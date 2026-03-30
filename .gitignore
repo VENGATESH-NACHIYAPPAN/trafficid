@@ -1,0 +1,20 @@
+# IDE files
+.idea/
+workspace.xml
+shelf
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset & large files
+datasets/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
